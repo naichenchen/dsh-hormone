@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-hormone
+      name: '@local/dsh-hormone'

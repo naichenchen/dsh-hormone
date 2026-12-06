@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Mood",
+    "description": "Emotion state machine — judges mood from conversation and shapes wording; persists across sessions and lets go on its own; three hard limits guarantee mood never changes facts"
+  }
+}

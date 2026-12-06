@@ -1,0 +1,17 @@
+{
+  "name": "@local/dsh-hormone",
+  "version": "0.1.0",
+  "description": "情绪状态机——按对话内容判断情绪、驱动表达；跨会话保留，会自己放下；三条底线保证情绪不改事实",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "cordis.patch.yml", "locale"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}
